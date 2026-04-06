@@ -116,7 +116,7 @@ A comprehensive, community-friendly knowledge base for web application security 
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/bug-bounty-kb.git
+git clone https://github.com/mudbbir23/bug-bounty-kb
 cd bug-bounty-kb
 
 # Browse notes locally using any markdown viewer
